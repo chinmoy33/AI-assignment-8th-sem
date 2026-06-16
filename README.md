@@ -146,7 +146,7 @@ The program generates:
 Example graph output:
 
 ```text
-hmm_probability_plot.png
+hmm_graph_probability.png
 ```
 
 ### How to Run
