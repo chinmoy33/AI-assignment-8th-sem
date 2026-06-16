@@ -33,7 +33,7 @@ The objective of this project is to demonstrate how adversarial search can be us
 ### How to Run
 
 ```bash
-python tic_tac_toe.py
+python tictactoe_minmax.py
 ```
 
 ---
@@ -76,7 +76,7 @@ The objective of this project is to visually explain how Alpha-Beta pruning redu
 ### How to Run
 
 ```bash
-python alpha_beta_visualizer.py
+python alpha_beta_new.py
 ```
 
 ### Example Input
@@ -84,7 +84,7 @@ python alpha_beta_visualizer.py
 Tree Structure:
 
 ```text
-1 3 2 2 2 2 1 2 1 1 2
+3 2 2 2 2 1 2 1 1 2
 ```
 
 Leaf Values:
@@ -152,7 +152,7 @@ hmm_probability_plot.png
 ### How to Run
 
 ```bash
-python weather_prediction_hmm.py
+python Hidden_markov_model_weather-prediction.py
 ```
 
 ---
@@ -171,13 +171,13 @@ python weather_prediction_hmm.py
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/artificial-intelligence-projects.git
+git clone https://github.com/chinmoy33/AI-assignment-8th-sem.git
 ```
 
 Navigate into the project directory:
 
 ```bash
-cd artificial-intelligence-projects
+cd AI_Assignment_8th_sem
 ```
 
 Install dependencies:
@@ -191,23 +191,14 @@ pip install numpy matplotlib
 # Suggested Repository Structure
 
 ```text
-Artificial-Intelligence-Projects/
-│
-├── TicTacToe-Minimax/
-│   ├── tic_tac_toe.py
-│   └── README.md
-│
-├── AlphaBeta-Pruning-Visualizer/
-│   ├── alpha_beta_visualizer.py
-│   └── README.md
-│
-├── Weather-Prediction-HMM/
-│   ├── weather_prediction_hmm.py
-│   ├── hmm_probability_plot.png
-│   └── README.md
-│
+AI_Assignment_8th_sem/
+├── tictactoe_minmax.py
+├── tictactoe_png.png
+├── alpha_beta_new.py
+├── alpha_beta_pruning_png.png
+├── Hidden_markov_model_weather-prediction.py
+├── hmm_graph_probability.png
 └── README.md
-```
 
 ---
 
